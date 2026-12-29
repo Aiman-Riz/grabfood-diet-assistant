@@ -17,9 +17,48 @@
         <!-- main holds all the screens. Only one is visible at a time -->
         <main>
             <!-- Screen 1: diet profile (Cloud feature) -->
+            <!-- Screen 1: diet profile (Cloud feature) -->
             <section id="profile" class="screen">
                 <h1>Your diet profile</h1>
-                <p>Profile form goes here.</p>
+                <p class="note">Saved to your account. Set it once and it stays.</p>
+
+                <!-- The form. Submitting it runs saveProfile() in app.js -->
+                <form id="profile-form">
+
+                    <!-- Daily calorie goal: a number input -->
+                    <label for="calorie-goal">Daily calorie goal (kcal)</label>
+                    <input id="calorie-goal" type="number" min="800" max="5000" value="2000" required>
+
+                    <!-- Health goal: only one can be chosen (radio buttons) -->
+                    <fieldset>
+                        <legend>Health goal</legend>
+                        <label><input type="radio" name="health-goal" value="lose" checked> Lose weight</label>
+                        <label><input type="radio" name="health-goal" value="maintain"> Maintain</label>
+                        <label><input type="radio" name="health-goal" value="gain"> Gain</label>
+                    </fieldset>
+
+                    <!-- Diet type: several can be chosen (checkboxes) -->
+                    <fieldset>
+                        <legend>Diet type</legend>
+                        <label><input type="checkbox" name="diet" value="halal"> Halal</label>
+                        <label><input type="checkbox" name="diet" value="vegetarian"> Vegetarian</label>
+                        <label><input type="checkbox" name="diet" value="non-pork"> Non-pork</label>
+                        <label><input type="checkbox" name="diet" value="low-carb"> Low carb</label>
+                        <label><input type="checkbox" name="diet" value="low-sugar"> Low sugar</label>
+                    </fieldset>
+
+                    <!-- Allergies: several can be chosen -->
+                    <fieldset>
+                        <legend>Allergies</legend>
+                        <label><input type="checkbox" name="allergy" value="peanuts"> Peanuts</label>
+                        <label><input type="checkbox" name="allergy" value="shellfish"> Shellfish</label>
+                        <label><input type="checkbox" name="allergy" value="dairy"> Dairy</label>
+                        <label><input type="checkbox" name="allergy" value="gluten"> Gluten</label>
+                        <label><input type="checkbox" name="allergy" value="egg"> Egg</label>
+                    </fieldset>
+
+                    <button type="submit" class="primary-btn">Save profile</button>
+                </form>
             </section>
 
             <!-- Screen 2: home with recommended dishes (AI feature) -->
@@ -54,6 +93,8 @@
             <button data-screen="insights">Insights</button>
             <button data-screen="profile">Profile</button>
         </nav>
+        <!-- Small pop-up message for user feedback (requirement 6) -->
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
     </div>
 
     <!-- Load our JavaScript last, after the page content exists -->

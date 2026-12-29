@@ -61,3 +61,77 @@ main {
     font-weight: 700;
     border-top: 3px solid #00a650;
 }
+
+/* Small grey helper text under headings */
+.note {
+    color: #4b5563;
+    font-size: 13px;
+}
+
+/* Form layout: stack fields with space between */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form label {
+    font-size: 14px;
+}
+
+/* Number input: large and easy to tap */
+input[type="number"] {
+    height: 48px;
+    padding: 0 12px;
+    font-size: 16px;
+    border: 1.5px solid #6b7280;
+    border-radius: 8px;
+}
+
+/* Groups of options (radio and checkbox) with a border */
+fieldset {
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+legend {
+    font-weight: 700;
+    padding: 0 6px;
+}
+
+/* Main green button */
+.primary-btn {
+    height: 52px;
+    border: 0;
+    border-radius: 26px;
+    background: #00a650;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Toast message: hidden above the bottom menu until shown */
+.toast {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #111827;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+/* When the "show" class is added, the toast fades in */
+.toast.show {
+    opacity: 1;
+}

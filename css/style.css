@@ -1,0 +1,63 @@
+/* Make padding and borders count inside an element's width */
+* {
+    box-sizing: border-box;
+}
+
+/* Page background and default font */
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f3f4f6;
+    color: #111827;
+}
+
+/* The phone-sized container, centred on the page */
+.app {
+    max-width: 390px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* main takes all the space above the bottom menu */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Every screen is hidden by default */
+.screen {
+    display: none;
+}
+
+/* The screen with the "active" class is the one shown */
+.screen.active {
+    display: block;
+}
+
+/* Bottom menu stays at the bottom of the screen */
+.bottom-nav {
+    display: flex;
+    border-top: 1px solid #d1d5db;
+    position: sticky;
+    bottom: 0;
+    background: #fff;
+}
+
+/* Each menu button shares the width equally and is easy to tap (56px tall) */
+.bottom-nav button {
+    flex: 1;
+    height: 56px;
+    border: 0;
+    background: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* The current screen's button is bold with a green line on top */
+.bottom-nav button.active {
+    font-weight: 700;
+    border-top: 3px solid #00a650;
+}

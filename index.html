@@ -1,15 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>  
+
+<head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <!-- Makes the page fit a phone screen -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GrabFood Diet Assistant</title>
+    <!-- Link to our styles -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<h1>hello world</h1>
+    <!-- .app is the phone-sized container for the whole prototype -->
+    <div class="app">
 
+        <!-- main holds all the screens. Only one is visible at a time -->
+        <main>
+            <!-- Screen 1: diet profile (Cloud feature) -->
+            <section id="profile" class="screen">
+                <h1>Your diet profile</h1>
+                <p>Profile form goes here.</p>
+            </section>
 
+            <!-- Screen 2: home with recommended dishes (AI feature) -->
+            <section id="home" class="screen">
+                <h1>GrabFood</h1>
+                <p>Recommended dishes go here.</p>
+            </section>
+
+            <!-- Screen 3: dish detail, with nutrition and allergy warning -->
+            <section id="dish" class="screen">
+                <h1>Dish detail</h1>
+                <p>Nutrition and allergy warning go here.</p>
+            </section>
+
+            <!-- Screen 4: basket, with calorie total against the daily goal -->
+            <section id="cart" class="screen">
+                <h1>Your basket</h1>
+                <p>Cart and calorie total go here.</p>
+            </section>
+
+            <!-- Screen 5: intake dashboard (Big Data feature) -->
+            <section id="insights" class="screen">
+                <h1>Your food insights</h1>
+                <p>Dashboard goes here.</p>
+            </section>
+        </main>
+
+        <!-- Bottom menu. data-screen holds the id of the screen each button opens -->
+        <nav class="bottom-nav">
+            <button data-screen="home">Home</button>
+            <button data-screen="cart">Basket</button>
+            <button data-screen="insights">Insights</button>
+            <button data-screen="profile">Profile</button>
+        </nav>
+    </div>
+
+    <!-- Load our JavaScript last, after the page content exists -->
+    <script src="js/app.js"></script>
 </body>
+
 </html>

@@ -64,7 +64,30 @@
             <!-- Screen 2: home with recommended dishes (AI feature) -->
             <section id="home" class="screen">
                 <h1>GrabFood</h1>
-                <p>Recommended dishes go here.</p>
+
+                <!-- calories eatan today against the goal (big data feature, sample data for now) -->
+                <div class="today-card">
+                    <strong id="today-text">Today: 0 of 0 kcal</strong>
+                    <div class="bar">
+                        <div id="today-bar" class="bar-fill"></div>
+                    </div>
+                    <span id="today-left" class="note"></span>
+                </div>
+
+                <!-- Search box (user input) -->
+                <input id="search" type="search" placeholder="Search food or restaurants"
+                    aria-label="Search food or restaurants">
+
+                <!-- Filter (interactive control) -->
+                <label class="filter">
+                    <input type="checkbox" id="fit-only"> Only show dishes that fit my goal
+                </label>
+
+                <h2>Picked for you</h2>
+                <p id="reco-note" class="note"></p>
+
+                <!-- The dish cards are added here by app.js -->
+                <div id="dish-list" class="dish-list"></div>
             </section>
 
             <!-- Screen 3: dish detail, with nutrition and allergy warning -->

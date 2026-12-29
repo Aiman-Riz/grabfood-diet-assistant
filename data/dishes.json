@@ -1,0 +1,195 @@
+[
+    {
+        "id": 1,
+        "name": "Grilled chicken rice bowl",
+        "restaurant": "Warung Sehat",
+        "calories": 520,
+        "protein": 38,
+        "carbs": 54,
+        "fat": 14,
+        "diets": [
+            "halal",
+            "low-sugar"
+        ],
+        "allergens": []
+    },
+    {
+        "id": 2,
+        "name": "Steamed fish with vegetables",
+        "restaurant": "Kedai Ikan",
+        "calories": 430,
+        "protein": 34,
+        "carbs": 28,
+        "fat": 12,
+        "diets": [
+            "halal",
+            "low-carb",
+            "low-sugar",
+            "non-pork"
+        ],
+        "allergens": []
+    },
+    {
+        "id": 3,
+        "name": "Satay with peanut sauce",
+        "restaurant": "Satay Haji",
+        "calories": 680,
+        "protein": 36,
+        "carbs": 40,
+        "fat": 38,
+        "diets": [
+            "halal",
+            "non-pork"
+        ],
+        "allergens": [
+            "peanuts"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Nasi lemak with fried chicken",
+        "restaurant": "Nasi Lemak Corner",
+        "calories": 780,
+        "protein": 32,
+        "carbs": 85,
+        "fat": 34,
+        "diets": [
+            "halal",
+            "non-pork"
+        ],
+        "allergens": [
+            "egg",
+            "peanuts"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Vegetable tofu stir-fry",
+        "restaurant": "Green Bowl",
+        "calories": 360,
+        "protein": 18,
+        "carbs": 30,
+        "fat": 16,
+        "diets": [
+            "halal",
+            "vegetarian",
+            "low-carb",
+            "low-sugar",
+            "non-pork"
+        ],
+        "allergens": []
+    },
+    {
+        "id": 6,
+        "name": "Mee goreng mamak",
+        "restaurant": "Mamak Stall",
+        "calories": 640,
+        "protein": 20,
+        "carbs": 88,
+        "fat": 22,
+        "diets": [
+            "halal",
+            "non-pork"
+        ],
+        "allergens": [
+            "gluten",
+            "egg",
+            "shellfish"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Chicken soup with rice",
+        "restaurant": "Sup Ayam",
+        "calories": 410,
+        "protein": 30,
+        "carbs": 44,
+        "fat": 9,
+        "diets": [
+            "halal",
+            "low-sugar",
+            "non-pork"
+        ],
+        "allergens": []
+    },
+    {
+        "id": 8,
+        "name": "Tuna sandwich",
+        "restaurant": "Sandwich Co",
+        "calories": 450,
+        "protein": 26,
+        "carbs": 48,
+        "fat": 16,
+        "diets": [
+            "non-pork"
+        ],
+        "allergens": [
+            "gluten",
+            "egg"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Fruit and yogurt bowl",
+        "restaurant": "Fresh Bowl",
+        "calories": 280,
+        "protein": 10,
+        "carbs": 46,
+        "fat": 6,
+        "diets": [
+            "halal",
+            "vegetarian",
+            "non-pork"
+        ],
+        "allergens": [
+            "dairy"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Beef rendang with rice",
+        "restaurant": "Rumah Rendang",
+        "calories": 720,
+        "protein": 34,
+        "carbs": 80,
+        "fat": 28,
+        "diets": [
+            "halal",
+            "non-pork"
+        ],
+        "allergens": []
+    },
+    {
+        "id": 11,
+        "name": "Prawn fried rice",
+        "restaurant": "Wok Express",
+        "calories": 590,
+        "protein": 24,
+        "carbs": 78,
+        "fat": 18,
+        "diets": [
+            "halal",
+            "non-pork"
+        ],
+        "allergens": [
+            "shellfish",
+            "egg"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Grilled chicken salad",
+        "restaurant": "Salad Stop",
+        "calories": 330,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 15,
+        "diets": [
+            "halal",
+            "low-carb",
+            "low-sugar",
+            "non-pork"
+        ],
+        "allergens": []
+    }
+]

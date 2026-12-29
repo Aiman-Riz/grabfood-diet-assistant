@@ -135,3 +135,104 @@ legend {
 .toast.show {
     opacity: 1;
 }
+
+/* Card showing calories eaten today */
+.today-card {
+    border: 1.5px solid #6b7280;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+/* Grey track and dark fill of the progress bar */
+.bar {
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 5px;
+}
+
+.bar-fill {
+    height: 10px;
+    background: #00a650;
+    border-radius: 5px;
+    width: 0;
+}
+
+/* The bar turns red when the goal is passed */
+.bar-fill.over {
+    background: #dc2626;
+}
+
+/* Search box */
+input[type="search"] {
+    width: 100%;
+    height: 44px;
+    padding: 0 16px;
+    border: 1.5px solid #6b7280;
+    border-radius: 22px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.filter {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* List of dish cards */
+.dish-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dish-card {
+    text-align: left;
+    width: 100%;
+    border: 1.5px solid #6b7280;
+    border-radius: 10px;
+    padding: 12px;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-family: inherit;
+}
+
+.dish-card .name {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.dish-card .meta {
+    font-size: 13px;
+    color: #374151;
+}
+
+/* Dishes that conflict with an allergy are shaded and dashed */
+.dish-card.unsafe {
+    border-style: dashed;
+    background: #f3f4f6;
+}
+
+/* Small label on each card */
+.badge {
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 700;
+    border: 1.5px solid #111827;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+.badge.warn {
+    background: #111827;
+    color: #fff;
+}
